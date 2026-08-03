@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode — user-specific state (keep shared schemes/settings)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode build output
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# AI tooling / editor config
+.claude/
+.opencode/
